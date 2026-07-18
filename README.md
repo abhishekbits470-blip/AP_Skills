@@ -6,7 +6,7 @@ Reusable agent skills created by Abhishek Prabhakar.
 
 | Skill | Path | Use |
 | --- | --- | --- |
-| `humanizer` | `skills/humanizer/` | Edits AI-assisted English prose for clarity, voice, and semantic preservation while rejecting detector-evasion and disclosure-bypass requests. |
+| `humanizer` | `skills/humanizer/` | Self-contained editing-integrity skill for making AI-assisted English prose clearer, more natural, and more voice-faithful while rejecting detector-evasion and disclosure-bypass requests. |
 
 ## Install Locally For Codex
 
@@ -29,4 +29,4 @@ skills/
     evals/
 ```
 
-Each skill is self-contained. `SKILL.md` is the entry point; bundled references and evals live beside it.
+Each skill is self-contained. `SKILL.md` is the entry point and should contain the full operating guidance. Bundled references and evals may live beside it, but private source material, local research notes, and run artifacts are not published here.

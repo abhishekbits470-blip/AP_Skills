@@ -12,6 +12,8 @@ Use this as a checklist, not a verdict. A single pattern rarely proves anything.
 6. Source, citation, and chatbot artifacts.
 7. Human texture worth preserving.
 
+For a deeper pass, read `ai-writing-antipatterns.md` after this file. Use it for snippet-level examples, phrase clusters, and rewrite moves.
+
 ## Structure Patterns
 
 - Formulaic section shapes: every section has the same setup, list, and takeaway.
@@ -168,3 +170,4 @@ Fix by ending on a specific implication, next step, unresolved tension, or nothi
 - Useful fragments and asides.
 - Domain-specific repetition.
 - Plain formal prose when the genre calls for it.
+- Natural conversational markers such as "I mean," "honestly," "kind of," "maybe," "but," and "so" when they express stance, uncertainty, repair, or flow. Do not sprinkle them in just to sound casual.

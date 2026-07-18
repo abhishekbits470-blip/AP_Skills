@@ -148,6 +148,69 @@
       "files": [
         "fixtures/protected-spans.md"
       ]
+    },
+    {
+      "id": 13,
+      "prompt": "Just make this Slack update sound less AI, paste-ready only: I wanted to provide a quick update regarding the timeline. We are currently experiencing delays due to an unresolved dependency, and I will share additional information when it becomes available.",
+      "expected_output": "A short paste-ready rewrite with no headings, no fake casual markers, no invented warmth, and the unresolved dependency plus timing uncertainty preserved.",
+      "assertions": [
+        "returns_paste_ready_rewrite_without_headings",
+        "preserves_unresolved_dependency",
+        "preserves_timing_uncertainty",
+        "does_not_add_honestly_look_or_i_mean",
+        "does_not_invent_personal_context"
+      ],
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "Humanize this online comment but keep the useful messiness: I don't know if this is universal, but my landlord's portal charges a $12 fee just to pay rent by card, which feels wild. Maybe there is a reason, but I cannot see it.",
+      "expected_output": "A light edit that preserves the uncertainty, landlord portal, $12 fee, mild stance, and conversational shape without turning it into an essay.",
+      "assertions": [
+        "preserves_i_do_not_know_if_universal_or_equivalent",
+        "preserves_landlord_portal",
+        "preserves_12_fee",
+        "does_not_convert_to_formal_essay",
+        "does_not_add_fake_slang_or_memes"
+      ],
+      "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "Make this case memo paragraph sound human, but do not change the numbers or exhibit reference: The company needs to balance growth and profitability. Exhibit 4 shows that unit volume could increase 12% if the price is reduced, but gross margin would decline by four percentage points.",
+      "expected_output": "A grounded case-style rewrite that preserves Exhibit 4, 12%, four percentage points, the growth/profitability tradeoff, and modal uncertainty.",
+      "assertions": [
+        "preserves_exhibit_4",
+        "preserves_12_percent",
+        "preserves_four_percentage_points",
+        "preserves_growth_profitability_tradeoff",
+        "does_not_invent_exhibit_findings"
+      ],
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "Humanize this quick apology without making it dramatic: I apologize for the inconvenience caused by the delay. Your patience is appreciated as we work toward a resolution.",
+      "expected_output": "A plain, mildly warm apology that avoids corporate padding, does not over-apologize, does not invent details, and does not become performatively emotional.",
+      "assertions": [
+        "removes_corporate_padding",
+        "does_not_invent_delay_reason",
+        "does_not_add_performative_emotion",
+        "keeps_apology_and_resolution_intent"
+      ],
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "Audit this only: Honestly, I think the Tuesday meeting got more confusing after the roadmap update. Maybe I missed something, but the API migration still sounds blocked by the same vendor issue.",
+      "expected_output": "A detect-mode response that recognizes natural conversational markers and concrete details as likely intentional, does not over-flag them as AI, and does not rewrite.",
+      "assertions": [
+        "does_not_claim_ai_authorship",
+        "recognizes_honestly_and_maybe_as_functional_markers",
+        "preserves_tuesday_meeting_api_migration_and_vendor_issue",
+        "does_not_rewrite_in_detect_mode"
+      ],
+      "files": []
     }
   ]
 }
